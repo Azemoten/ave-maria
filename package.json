@@ -1,0 +1,25 @@
+{
+  "name": "sauna-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp sauna booking bot powered by Baileys and DeepSeek",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "pg": "^8.11.5",
+    "pino": "^9.2.0",
+    "pino-pretty": "^11.2.1",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
